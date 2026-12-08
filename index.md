@@ -2,7 +2,7 @@
 
 Every recipe and blog post from realfamilyrealfood.com, recovered from the Internet Archive.
 
-**[⬇ Download everything (zip)](realfamilyrealfood.zip)**
+**[⬇ Download everything (zip)](realfamilyrealfood.zip)** · **[📖 Recipe book (PDF)](Real%20Family%20Real%20Food%20-%20Recipe%20Book.pdf)**
 
 ## Recipes (108)
 
