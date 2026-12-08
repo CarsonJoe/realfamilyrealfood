@@ -72,53 +72,7 @@ Chop all soup veggies. The soup can be made and reheated very easily if you have
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### Last Hoorah!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Salmon- Grapefruit Salad & Asparagus Couscous
-
-### Tuesday
-
-Winter Citrus Chicken with Spiced Basmati Rice
-
-### Wednesday
-
-Tomato Soup & Buttermilk Cornbread
-
-### Thursday
-
-Chicken Pot Pie on the Fly
-
-### Monday: Salmon- Grapefruit Salad & Asparagus Couscous
+# Monday: Salmon- Grapefruit Salad & Asparagus Couscous
 
 I gotta get this crew on track and this is just the right dinner to do it. Lots of healthy, real food and so easy to prepare.
 
@@ -180,12 +134,6 @@ Serves: 4        Prep: 10     Cooking: 20
 
 16. Top with salmon and drizzle salads withany leftover juice or dressing.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/378)*
 
@@ -243,53 +191,7 @@ Serves: 4     Prep: 15     Cooking: 20
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### April 16, 2017
-
-### This Week's Theme:
-
-### Wish Me Luck!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Split Pea Soup
-
-### Tuesday
-
-Lemon-Thyme Chicken with Carrots and Herbed Quinoa
-
-### Wednesday
-
-Linguine Aglio e Olio and Green Beans
-
-### Thursday
-
-Chicken Curry
-
-### Wednesday: Linguine Aglio e Olio and Green Beans
+# Wednesday: Linguine Aglio e Olio and Green Beans
 
 My little was home with a horrible old. I made a big batch of Aglio e Olio for her and then added the green beans at dinnertime. Who’s got time to be a nurse and a chef?!?
 
@@ -354,12 +256,6 @@ Grate the Parmesan.
 
 16. Top green beans with pasta and serve immediately.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/404)*
 
@@ -415,53 +311,7 @@ Chop the onion, carrot, celery and bell pepper.
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### My Favorite Market
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Pecan Chicken and Cauliflower with Blue Cheese Dip
-
-### Tuesday
-
-Flank Steak, Asparagus and Leeks with Romesco Sauce
-
-### Wednesday
-
-Caprese Subs and Corn on the Cob
-
-### Thursday
-
-Steakhouse Salad
-
-### Monday: Pecan Chicken and Cauliflower with Blue Cheese Dip
+# Monday: Pecan Chicken and Cauliflower with Blue Cheese Dip
 
 This dinner of finger foods is as adult-friendly as it is kid-friendly.  This dip is really a fantastic blue cheese dressing recipe that is a staple in my fridge.  We will use it tonight and later in the week.
 
@@ -519,65 +369,13 @@ Make the dressing. Add all dip ingredients to a blender and puree. Store in the 
 
 9. Serve chicken sliced with cauliflower and blue cheese dip.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/433)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### My Favorite Market
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Pecan Chicken and Cauliflower with Blue Cheese Dip
-
-### Tuesday
-
-Flank Steak, Asparagus and Leeks with Romesco Sauce
-
-### Wednesday
-
-Caprese Subs and Corn on the Cob
-
-### Thursday
-
-Steakhouse Salad
-
-### Tuesday: Flank Steak, Asparagus and Leeks with Romesco Sauce
+# Tuesday: Flank Steak, Asparagus and Leeks with Romesco Sauce
 
 The Spanish nailed it with their Romesco’s combo of earthy nuts, sweet tomato and the tart tang from the vinegar. It’s fantastic on the steak as well as the veggies. Hell, it’s fantastic on cardboard! Get this dinner down because it will become your go to this summer. Both the Romesco sauce and steaks can be prepared ahead. NOTE: We are doubling the flank steak for use later in the week.
 
@@ -639,65 +437,13 @@ Marinate the steak. Mix first 4 steak ingredients in small bowl. Place each stea
 
 12. Allow second steak to come to room temp before you store it in the fridge.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/434)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### My Favorite Market
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Pecan Chicken and Cauliflower with Blue Cheese Dip
-
-### Tuesday
-
-Flank Steak, Asparagus and Leeks with Romesco Sauce
-
-### Wednesday
-
-Caprese Subs and Corn on the Cob
-
-### Thursday
-
-Steakhouse Salad
-
-### Wednesday: Caprese Subs and Corn on the Cob
+# Wednesday: Caprese Subs and Corn on the Cob
 
 The Caprese is a classic combo that works on its own, on a pizza, in a pasta and now in a sub. Be sure to soak the bread a bit in the vinegar dressing. As a matter of fact, these can be made ahead, wrapped tightly and served  - I think they are even better that way.
 
@@ -739,65 +485,13 @@ Shuck the corn.
 
 7. Serve subs, cut in half, with corn on the cob.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/435)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### My Favorite Market
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Pecan Chicken and Cauliflower with Blue Cheese Dip
-
-### Tuesday
-
-Flank Steak, Asparagus and Leeks with Romesco Sauce
-
-### Wednesday
-
-Caprese Subs and Corn on the Cob
-
-### Thursday
-
-Steakhouse Salad
-
-### Thursday: Steakhouse Salad
+# Thursday: Steakhouse Salad
 
 I often choose a big, hearty salad like this on the weekends when I need to clean out the veggie drawer and don’t want to cook. You really can add anything – leftover corn, spinach, red peppers, mushrooms, herbs – whatever you have rattling around. As easy as it is to make, it's just as impressive when served.
 
@@ -824,65 +518,13 @@ Serves: 4    Prep: 10    Cooking: 0!
 
 4. Drizzle with dressing, a few good grinds of pepper and serve.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/436)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Cooking for a Crowd
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Spiced Shrimp & Scallop Skewers over Couscous
-
-### Tuesday
-
-Bloody Mary Tri Tip and Corn Salad
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Pesto Tri Tip Sub and Caprese Salad
-
-### Monday: Spiced Shrimp & Scallop Skewers over Couscous
+# Monday: Spiced Shrimp & Scallop Skewers over Couscous
 
 This dinner can be prepared ahead and the amounts can be adjusted easily. You can broil or grill the skewers before you go or pack them up and grill them at the party! Note: Keep the couscous in an airtight container so that it doesn’t dry out.
 
@@ -953,65 +595,13 @@ Chop all the vegetables.
 
 16. To serve, place skewers over a fluffy bed of couscous.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/450)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Cooking for a Crowd
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Spiced Shrimp & Scallop Skewers over Couscous
-
-### Tuesday
-
-Bloody Mary Tri Tip and Corn Salad
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Pesto Tri Tip Sub and Caprese Salad
-
-### Tuesday: Bloody Mary Tri Tip and Corn Salad
+# Tuesday: Bloody Mary Tri Tip and Corn Salad
 
 Talk about bang for the buck! Mix Bloody Mary’s, enjoy one, and then marinate the tri tip for 2 days. They can be grilled ahead or at the party. Alternately, you can roast them in the oven – in fact, the marinade comes through even more. Either way, it’s always a crowd favorite. NOTE: This recipe is for two tri tips, one to be used later in the week.
 
@@ -1064,65 +654,13 @@ Marinate the steak for 24-48 hours. In a large sealable bag, place celery salt a
 
 8. Serve slices alongside the corn salad.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/451)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Cooking for a Crowd
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Spiced Shrimp & Scallop Skewers over Couscous
-
-### Tuesday
-
-Bloody Mary Tri Tip and Corn Salad
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Pesto Tri Tip Sub and Caprese Salad
-
-### Thursday: Pesto Tri Tip Sub and Caprese Salad
+# Thursday: Pesto Tri Tip Sub and Caprese Salad
 
 A pal suggested this dish for the Super Bowl and I never forgot it. Now, here it is!
 
@@ -1180,65 +718,13 @@ Remove tri tip from fridge 30 minutes before slicing.
 
 8. Serve on a huge platter or pizza peel along with the arranged salad.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/452)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Cooking for a Crowd
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Spiced Shrimp & Scallop Skewers over Couscous
-
-### Tuesday
-
-Bloody Mary Tri Tip and Corn Salad
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Pesto Tri Tip Sub and Caprese Salad
-
-### Wednesday: Greek Pizzas
+# Wednesday: Greek Pizzas
 
 Make-Your-Own-Pizza parties are one of our summertime favorites at my house. Kids and adults alike LOVE to make their own pizza. Heat the grill, throw out a bunch of toppings and let her rip! For this recipe, we are using the oven and premade dough. But, a home-made dough is the best – find the recipe on Mary Beth’s blog. Chilled, lemony broccoli is the perfect side.
 
@@ -1296,12 +782,6 @@ If the sundried tomatoes are dried, reconstitute them in hot water.
 11. Bake again for 6-7 minutes or until cheese it melted. Repeat with remaining pizzas.
 
 12. Serve pizzas hot with cold broccoli on the side.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/453)*
@@ -1369,53 +849,7 @@ You can cook the potatoes ahead. Store in the fridge.
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### STRATEGY INTEL AHEAD: Prep Opportunity
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Monte Cristo Sandwiches
-
-### Tuesday
-
-Grilled Chicken Teriyaki Skewers
-
-### Wednesday
-
-Tostadas
-
-### Thursday
-
-Sonoma Chicken Salad Cups
-
-### Tuesday: Grilled Chicken Teriyaki Skewers
+# Tuesday: Grilled Chicken Teriyaki Skewers
 
 Sweet and tangy teriyaki sauce is a Real Family Real Food favorite. Unfortunately, most teriyaki recipes call for ¼ - ½ cup sugar. The addition of pineapple juice and mirin, a naturally sweet rice cooking wine, allows us to replace processed sugar with natural ones – and its yummy! Both the noodles and kale salad can be made in the morning or early afternoon to save time. NOTE: We are grilling and extra pound of plain chicken tenders for use later in the week.
 
@@ -1492,65 +926,13 @@ If using wooden skewers, soak them for 30 minutes.
 
 14. Serve teriyaki skewers over noodles and kale salad. Brush or spoon extra teriyaki sauce (cooked marinade) over the top.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/488)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### STRATEGY INTEL AHEAD: Prep Opportunity
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Monte Cristo Sandwiches
-
-### Tuesday
-
-Grilled Chicken Teriyaki Skewers
-
-### Wednesday
-
-Tostadas
-
-### Thursday
-
-Sonoma Chicken Salad Cups
-
-### Thursday: Sonoma Chicken Salad Cups
+# Thursday: Sonoma Chicken Salad Cups
 
 Everybody loves this salad. I love it especially because it's full of things I always seem to have on hand. Full disclosure: It’s summer and we had ours on the go with a bag of chips!
 
@@ -1590,65 +972,13 @@ The salad is best made 1-4 hours ahead.
 
 5. Roll up like a burrito and your done!
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/489)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### STRATEGY INTEL AHEAD: Prep Opportunity
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Monte Cristo Sandwiches
-
-### Tuesday
-
-Grilled Chicken Teriyaki Skewers
-
-### Wednesday
-
-Tostadas
-
-### Thursday
-
-Sonoma Chicken Salad Cups
-
-### Monday: Monte Cristo Sandwiches
+# Monday: Monte Cristo Sandwiches
 
 When I was a little girl, my mother would get us dressed up and we would go shopping at Malley’s Department Store in New Haven. We would have lunch at their counter and I would order this sandwich. I thought it was so very fancy and that I was really livin’! You can opt out of the powdered sugar and jam - but I just can’t.
 
@@ -1701,65 +1031,13 @@ Cut fruit, toss with oj, salt and olive oil and refrigerate.
 
 9. Serve immediately, dusted with confectioners' sugar and a heaping side of fruit. Add dollop of red currant jam and now YOU are really livin’!
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/490)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### STRATEGY INTEL AHEAD: Prep Opportunity
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Monte Cristo Sandwiches
-
-### Tuesday
-
-Grilled Chicken Teriyaki Skewers
-
-### Wednesday
-
-Tostadas
-
-### Thursday
-
-Sonoma Chicken Salad Cups
-
-### Wednesday: Tosadas
+# Wednesday: Tosadas
 
 I usually make my tostadas by frying leftover corn tortillas. But, I just found these crispy tostadas at the market and they are a tremendous timesaver. And, no mess. Load them up with whatever you have on hand  - olives, peppers, corn, white onion, zucchini, avocado, rice - all sounds good to me. Save this as a great DIY idea - how about Tostada Bar for a party?
 
@@ -1798,12 +1076,6 @@ Serves: 4     Prep: 15     Cooking: 8-10
 8. Continue to layer with lettuce, tomato, salsa and anything else you have around.
 
 9. Serve with a wedge of lime and plenty of napkins.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/491)*
@@ -1916,55 +1188,9 @@ The sauce can be made up to a day ahead if you’d like.
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Wednesday: Goat Cheese and Leek Tart
 
-![Tell a Friend](images/494-goat-cheese-and-leek-tart.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Where's My ... ??
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
-
-### Tuesday
-
-Grilled Flank Steak with Tomato Peach Salad & Burrata
-
-### Wednesday
-
-Goat Cheese and Leek Tart
-
-### Thursday
-
-Thai Beef Salad
-
-### Wednesday: Goat Cheese and Leek Tart
+![Wednesday: Goat Cheese and Leek Tart](images/494-goat-cheese-and-leek-tart.jpg)
 
 This tart is most delicious once baked and allowed to rest a bit so, I like to make it in the morning. Once it cools, it will keep in the fridge – just remove it for 15-30 minutes before you want to serve dinner. And, c'mon, did you see the pic? Lots of "wow" factor and it's barely cooking. Love that.
 
@@ -2038,67 +1264,15 @@ Chop and clean the leeks. Remove the dark green tops and roots ends. Cut in half
 
 19. Cut tart into wedges and serve alongside.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/494)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Monday: Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
 
-![Tell a Friend](images/499-bacon-wrapped-fish-summer-squash-couscous-and-tomatoes.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Where's My ... ??
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
-
-### Tuesday
-
-Grilled Flank Steak with Tomato Peach Salad & Burrata
-
-### Wednesday
-
-Goat Cheese and Leek Tart
-
-### Thursday
-
-Thai Beef Salad
-
-### Monday: Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
+![Monday: Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes](images/499-bacon-wrapped-fish-summer-squash-couscous-and-tomatoes.jpg)
 
 This preparation makes fish an easy sell because, well, it’s got bacon! The instructions below are for individually wrapped “nugget” sized pieces. That is what I have always done but this time I threaded both a strip of bacon and the pieces on skewers for the grill. Whether you are grilling or roasting, it’s straight up yummy. Pssst...I spy a few Padron peppers in the pic!
 
@@ -2152,67 +1326,15 @@ Serves: 4     Prep: 20     Cooking: 25
 
 11. Serve fish atop the couscous with tomatoes on the side. Sprinkle the plate with Italian parsley.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/499)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Tuesday: Grilled Flank Steak with Tomato Peach Salad & Burrata
 
-![Tell a Friend](images/500-grilled-flank-steak-with-tomato-peach-salad-burrata.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Where's My ... ??
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
-
-### Tuesday
-
-Grilled Flank Steak with Tomato Peach Salad & Burrata
-
-### Wednesday
-
-Goat Cheese and Leek Tart
-
-### Thursday
-
-Thai Beef Salad
-
-### Tuesday: Grilled Flank Steak with Tomato Peach Salad & Burrata
+![Tuesday: Grilled Flank Steak with Tomato Peach Salad & Burrata](images/500-grilled-flank-steak-with-tomato-peach-salad-burrata.jpg)
 
 Summer on a plate, that’s tonight’s dinner. And, it’s fitting for company or just your crew. NOTE: We are cooking extra steak and we are forgoing the usual marinade for a simple olive oil, salt and pepper, as I don’t want the leftovers to compete with Thursday’s salad dressing.
 
@@ -2261,67 +1383,15 @@ Serves: 4     Prep: 15     Cooking: 15
 
 10. Allow the remaining steak to cool completely before sealing it in an airtight container for use later in the week.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/500)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Thursday: Thai Beef Salad
 
-![Tell a Friend](images/501-thai-beef-salad.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Where's My ... ??
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Bacon Wrapped Fish, Summer Squash CousCous and Tomatoes
-
-### Tuesday
-
-Grilled Flank Steak with Tomato Peach Salad & Burrata
-
-### Wednesday
-
-Goat Cheese and Leek Tart
-
-### Thursday
-
-Thai Beef Salad
-
-### Thursday: Thai Beef Salad
+![Thursday: Thai Beef Salad](images/501-thai-beef-salad.jpg)
 
 This is an old tried and true version of a Cooking Light recipe from back in the days when my kids were little. It never disappoints. Wanna really go off? Layer it in a bowls and throw a perfectly fried egg on top. That’s livin’.
 
@@ -2364,12 +1434,6 @@ Make the dressing by combining all of the ingredients in a bowl.
 5. Divide salad evenly among the plates and arrange sliced steak on top.
 
 6. Sprinkle each salad with peanuts.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/501)*
@@ -2976,55 +2040,9 @@ The squash can be made at any time during the day and simply reheated.
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Monday: Split Pea Soup
 
-![Tell a Friend](images/550-split-pea-soup.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### April 20, 2017
-
-### This Week's Theme:
-
-### Wish Me Luck!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Split Pea Soup
-
-### Tuesday
-
-Lemon-Thyme Chicken with Carrots and Herbed Quinoa
-
-### Wednesday
-
-Linguine Aglio e Olio and Green Beans
-
-### Thursday
-
-Chicken Curry
-
-### Monday: Split Pea Soup
+![Monday: Split Pea Soup](images/550-split-pea-soup.jpg)
 
 This is a bit lighter, thinner version of a classic with all the traditional flavor. The soup can be cooled and refrigerated for up to 3 days, or frozen for up to 3 months.
 
@@ -3080,67 +2098,15 @@ Rinse the ham hocks and split peas. This soup can be made at any time during the
 
 14. Serve hot.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/550)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Thursday: Chicken Curry
 
-![Tell a Friend](images/551-chicken-curry.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### April 16, 2017
-
-### This Week's Theme:
-
-### Wish Me Luck!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Split Pea Soup
-
-### Tuesday
-
-Lemon-Thyme Chicken with Carrots and Herbed Quinoa
-
-### Wednesday
-
-Linguine Aglio e Olio and Green Beans
-
-### Thursday
-
-Chicken Curry
-
-### Thursday: Chicken Curry
+![Thursday: Chicken Curry](images/551-chicken-curry.jpg)
 
 Are you allergic to coconut? Or, do you just plain hate coconut? This one’s for you! I had a little friend over who falls into both categories but really wanted chicken curry – so here it is! If you like your curry light, stick with this recipe. If you like it a little hotter, try 1 tablespon curry and 1/2 tablespoon Madras curry. Want to kick it up a little? Add peas or top with mango, cilantro, or peanuts - yum!
 
@@ -3198,67 +2164,15 @@ Soak the apricots. Soak the apricots in boiling water until plump - about 20 min
 
 13. Serve the chicken curry over the rice, topped with the scallions.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/551)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Tuesday: Lemon-Thyme Chicken with Carrots and Herbed Quinoa
 
-![Tell a Friend](images/552-lemon-thyme-chicken-with-carrots-and-herbed-quinoa.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### April 16, 2017
-
-### This Week's Theme:
-
-### Wish Me Luck!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Split Pea Soup
-
-### Tuesday
-
-Lemon-Thyme Chicken with Carrots and Herbed Quinoa
-
-### Wednesday
-
-Linguine Aglio e Olio and Green Beans
-
-### Thursday
-
-Chicken Curry
-
-### Tuesday: Lemon-Thyme Chicken with Carrots and Herbed Quinoa
+![Tuesday: Lemon-Thyme Chicken with Carrots and Herbed Quinoa](images/552-lemon-thyme-chicken-with-carrots-and-herbed-quinoa.jpg)
 
 This chicken is a Real Family Real Food favorite and one that I make over and over. I found all these diferent colored carrots at the market  - fun! NOTE: We are roasting extra chicken for use later in the week.
 
@@ -3313,65 +2227,13 @@ Chop the carrots and herbs.
 
 10. Allow chicken to rest for 5 minutes and then serve over quinoa with carrots.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/552)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### September 18, 2019
-
-### This Week's Theme:
-
-### A Killer Veggie Chili
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto Wrapped Cod with Spaghetti Squash
-
-### Tuesday
-
-London Broil, Carrot-Parsnip Mash & Asparagus
-
-### Wednesday
-
-A Killer Veggie Chili
-
-### Thursday
-
-Steak Tacos and Salsa Red Rice
-
-### Tuesday: London Broil, Carrot-Parsnip Mash & Asparagus
+# Tuesday: London Broil, Carrot-Parsnip Mash & Asparagus
 
 I like to go with 2 seperate pieces of London Broil if I can. NOTE: We are cooking extra beef for use later in the week. I like to cook it a bit under, bring to room temp, wrap and store in the fridge.
 
@@ -3431,65 +2293,13 @@ Peel the carrots and parsnips. When chopping the parsnips, remove the white core
 
 12. Holding knife at a 45º angle, thinly slice the meat across the grain and serve with asparagus and mash.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/553)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### A Killer Veggie Chili
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto Wrapped Cod with Spaghetti Squash
-
-### Tuesday
-
-London Broil, Carrot-Parsnip Mash & Asparagus
-
-### Wednesday
-
-A Killer Veggie Chili
-
-### Thursday
-
-Steak Tacos and Salsa Red Rice
-
-### Wednesday: A Killer Veggie Chili
+# Wednesday: A Killer Veggie Chili
 
 Bust out the slowcooker! I served this chili to a bunch of hungry baseball fans and it was a hit! It is hearty and healthy and most important, delicious.
 
@@ -3522,65 +2332,13 @@ Serves: 4     Prep: 20      Cooking: 4-5 hours
 
 4. Serve the chili with the sour cream, yogurt, scallions, or tortilla chips.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/554)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### A Killer Veggie Chili
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto Wrapped Cod with Spaghetti Squash
-
-### Tuesday
-
-London Broil, Carrot-Parsnip Mash & Asparagus
-
-### Wednesday
-
-A Killer Veggie Chili
-
-### Thursday
-
-Steak Tacos and Salsa Red Rice
-
-### Monday: Prosciutto Wrapped Cod with Spaghetti Squash
+# Monday: Prosciutto Wrapped Cod with Spaghetti Squash
 
 Don’t freak out at the length of these instructions – there’s just a lot of good info! We are just baking the raw squash, browning sausage and pan/oven roasting the fish. Very straighforward stuff that SO worth it.. I chose to use frozen cod as the fresh didn’t look so hot. It was still moist and flavorful – and less expensive – score one for me!
 
@@ -3641,65 +2399,13 @@ The squash dish can be prepared and reheated up to a day ahead. Then, it’s jus
 
 16. Divide the mixture among four plates and top with a piece of fish.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/555)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### A Killer Veggie Chili
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto Wrapped Cod with Spaghetti Squash
-
-### Tuesday
-
-London Broil, Carrot-Parsnip Mash & Asparagus
-
-### Wednesday
-
-A Killer Veggie Chili
-
-### Thursday
-
-Steak Tacos and Salsa Red Rice
-
-### Thursday: Steak Tacos and Salsa Red Rice
+# Thursday: Steak Tacos and Salsa Red Rice
 
 This is dinner on the run – and probably got the most accolades from my crew! Yes, I am using frozen brown rice again. Make it anyway you’d like – I’m just super tight on time.
 
@@ -3744,12 +2450,6 @@ Serves: 4     Prep: 15     Cooking: 10
 9. Heat the tortillas in the skillet and allow everyone to assemble their tacos as they’d like.
 
 10. Boom. Done.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/556)*
@@ -4005,53 +2705,7 @@ Make the tzatziki and store in the fridge.
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Everyone Could Use Reminder
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto and Brussels Sprouts Pizza
-
-### Tuesday
-
-Baked Chicken and Speedy Mac n Cheese
-
-### Wednesday
-
-Winter Squash and Apple Soup
-
-### Thursday
-
-Chicken & Peanut Noodle Bowl
-
-### Monday: Prosciutto and Brussels Sprouts Pizza
+# Monday: Prosciutto and Brussels Sprouts Pizza
 
 Serves: 4      Prep: 15      Cooking 30
 
@@ -4108,65 +2762,13 @@ Bring dough to room temperature.
 
 10. Serve with the pizza and cracked red pepper, for sprinkling.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/591)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Everyone Could Use Reminder
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto and Brussels Sprouts Pizza
-
-### Tuesday
-
-Baked Chicken and Speedy Mac n Cheese
-
-### Wednesday
-
-Winter Squash and Apple Soup
-
-### Thursday
-
-Chicken & Peanut Noodle Bowl
-
-### Tuesday: Baked Chicken and Speedy Mac n Cheese
+# Tuesday: Baked Chicken and Speedy Mac n Cheese
 
 Basic and tasty - this dinner just works. I use quinoa elbows for the mac - we really like them!
 
@@ -4242,65 +2844,13 @@ Salt pepper and herbs. Add chicken, seal and mix around to coat the chicken. Ref
 
 15. Serve chicken with mac and snap peas – and, if you are at my house, nothing touching!! Oy
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/592)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Everyone Could Use Reminder
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto and Brussels Sprouts Pizza
-
-### Tuesday
-
-Baked Chicken and Speedy Mac n Cheese
-
-### Wednesday
-
-Winter Squash and Apple Soup
-
-### Thursday
-
-Chicken & Peanut Noodle Bowl
-
-### Wednesday: Winter Squash and Apple Soup
+# Wednesday: Winter Squash and Apple Soup
 
 The fragrant spices and luscious texture make this soup absolutely irresistible. The original recipe called for acorn squash but they are a pain to peel so I went with butternut. I used a boxed cornbread mix tonight but, if you like to make it from scratch, here’s a buttermilk cornbread we like to do.
 
@@ -4349,65 +2899,13 @@ If you purchased whole squash, you can peel, seed and chop it ahead and keep cov
 
 10. Stir in the lime juice and keep warm until the cornbread is ready to serve.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/593)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### August 24, 2019
-
-### This Week's Theme:
-
-### Everyone Could Use Reminder
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Prosciutto and Brussels Sprouts Pizza
-
-### Tuesday
-
-Baked Chicken and Speedy Mac n Cheese
-
-### Wednesday
-
-Winter Squash and Apple Soup
-
-### Thursday
-
-Chicken & Peanut Noodle Bowl
-
-### Thursday: Chicken & Peanut Noodle Bowl
+# Thursday: Chicken & Peanut Noodle Bowl
 
 Got 20 minutes? You’ve got dinner that doesn’t taste like leftovers at all. The chopped peanuts are optional as they are a pain – we just happen to be big baseball fans and always seem to have them around. Please don’t use cocktail peanuts. TIP: I've made this with almond butter too - tasty!
 
@@ -4453,65 +2951,13 @@ Serves: 4    Prep: 10    Cooking: 10
 
 10. Divide evenly between four bowls and top with chopped peanuts (optional), shoots and sprouts.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/594)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### January 25, 2021
-
-### This Week's Theme:
-
-### Back to Basics
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cornflake Crusted Cod & Succotash
-
-### Tuesday
-
-One Stop Roasted Beef, Tomatoes and Potatoes
-
-### Wednesday
-
-Fusilli with Brie, Mushrooms and Arugula
-
-### Thursday
-
-Hot Beef Subs
-
-### Monday: Cornflake Crusted Cod & Succotash
+# Monday: Cornflake Crusted Cod & Succotash
 
 The trick to a great crust is to let it sit for 10-15 minutes before you fry it. And, did you know that when you say succotash you are speaking Narragansett? You are! The Narragansett tribe lived on the shores of Rhode Island. Want more vocab? How about squash, powoww, papoose and moose.
 
@@ -4568,65 +3014,13 @@ Serves: 4    Prep: 10     Cooking: 30
 
 15. To serve, top succotash with fish.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/595)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### January 25, 2021
-
-### This Week's Theme:
-
-### Back to Basics
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cornflake Crusted Cod & Succotash
-
-### Tuesday
-
-One Stop Roasted Beef, Tomatoes and Potatoes
-
-### Wednesday
-
-Fusilli with Brie, Mushrooms and Arugula
-
-### Thursday
-
-Hot Beef Subs
-
-### Wednesday: Fusilli with Brie, Mushrooms and Arugula
+# Wednesday: Fusilli with Brie, Mushrooms and Arugula
 
 I tore this recipe out of a magazine years ago, made it that night and it's been in the rotation ever since. It’s great after the holidays or a party when you have the Brie leftover and veggies rattling around in the fridge. The Brie melts into a buttery, light sauce that everyone likes – even the littles. NOTE: The pasta in the photo is a quinoa pasta.
 
@@ -4667,65 +3061,13 @@ Chop the veggies and cheese so you are ready to go at dinnertime.
 
 9. Taste for salt and pepper and serve immediately.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/596)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### January 25, 2021
-
-### This Week's Theme:
-
-### Back to Basics
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cornflake Crusted Cod & Succotash
-
-### Tuesday
-
-One Stop Roasted Beef, Tomatoes and Potatoes
-
-### Wednesday
-
-Fusilli with Brie, Mushrooms and Arugula
-
-### Thursday
-
-Hot Beef Subs
-
-### Tuesday: One Stop Roasted Beef, Tomatoes and Potatoes
+# Tuesday: One Stop Roasted Beef, Tomatoes and Potatoes
 
 This checks two boxes for me – it’s a solid weeknight dinner and I only have to wash one pan. I do the whole thing on a baking sheet. The tomatoes, nestled under the roasting beef, are insanely yummy.  NOTE: We are roasting extra beef for use later in the week.
 
@@ -4768,65 +3110,13 @@ Serves: 4      Prep: 5     Cooking: 1 hour
 
 12. Serve sliced beef with potatoes on the side and roasted tomatoes over top.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/597)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### January 25, 2021
-
-### This Week's Theme:
-
-### Back to Basics
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cornflake Crusted Cod & Succotash
-
-### Tuesday
-
-One Stop Roasted Beef, Tomatoes and Potatoes
-
-### Wednesday
-
-Fusilli with Brie, Mushrooms and Arugula
-
-### Thursday
-
-Hot Beef Subs
-
-### Thursday: Hot Beef Subs
+# Thursday: Hot Beef Subs
 
 The original recipe for this dish called it a cheesesteak. It is not. I lived in Philly for 5 years and I know my way around a cheesesteak. They are great but this is not that. This is a hot beef sub. Enjoy.
 
@@ -4866,12 +3156,6 @@ Slice the onions and peppers. You can even cook them ahead and warm at dinnertim
 9. Top with sliced veggie combo and ketchup, mustard, both or neither.
 
 10. Serve immediately.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/598)*
@@ -5306,53 +3590,7 @@ Serves: 4     Prep: 20     Cooking: 1 hour
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### September 19, 2019
-
-### This Week's Theme:
-
-### Lunchbox Blues? NO MORE!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Tequila Lime Fish Tacos
-
-### Tuesday
-
-Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
-
-### Wednesday
-
-Farfalle with Zucchini and Lemon
-
-### Thursday
-
-Kalua Pork Sliders
-
-### Monday: Tequila Lime Fish Tacos
+# Monday: Tequila Lime Fish Tacos
 
 Fish tacos are a go-to around here so when I find a new recipe for them I'm pretty psyched. The combo of tequila and cilantro bring a bright, summery flavor.
 
@@ -5399,65 +3637,13 @@ Serves: 4     Prep: 15     Cooking: 20
 
 7. Cut into strips and serve in warm tortillas with crema, shredded cabbage, lime wedges and peppers.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/663)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### September 19, 2019
-
-### This Week's Theme:
-
-### Lunchbox Blues? NO MORE!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Tequila Lime Fish Tacos
-
-### Tuesday
-
-Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
-
-### Wednesday
-
-Farfalle with Zucchini and Lemon
-
-### Thursday
-
-Kalua Pork Sliders
-
-### Tuesday: Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
+# Tuesday: Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
 
 We spent Spring Break '15 on the north shore of Kauai and there was this awesome food truck that we visited over and over. This is exactly what they told me to do to - you can find the red salt at most west coast grocery stores as well as Cost Plus. If you can find fresh pineapple - go for it! NOT: there will be extra pork for use later in the week.
 
@@ -5509,65 +3695,13 @@ Serves: 4     Prep: 15     Cooking: 13 hours on LOW, 30 minutes
 
 12. Serve shredded pork alongside tropical rice and bok choy.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/664)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### September 19, 2019
-
-### This Week's Theme:
-
-### Lunchbox Blues? NO MORE!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Tequila Lime Fish Tacos
-
-### Tuesday
-
-Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
-
-### Wednesday
-
-Farfalle with Zucchini and Lemon
-
-### Thursday
-
-Kalua Pork Sliders
-
-### Thursday: Kalua Pork Sliders
+# Thursday: Kalua Pork Sliders
 
 Don’t be fooled by these by their size, after 3 of these my crew is stuffed!
 
@@ -5596,65 +3730,13 @@ In a mixing bowl, whisk the mayo, salt and vinegar. Add the cabbage, apple and s
 
 3. Enjoy!
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/665)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### September 19, 2019
-
-### This Week's Theme:
-
-### Lunchbox Blues? NO MORE!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Tequila Lime Fish Tacos
-
-### Tuesday
-
-Slow Cooker Kalua Pork, Tropical Rice and Bok Choy
-
-### Wednesday
-
-Farfalle with Zucchini and Lemon
-
-### Thursday
-
-Kalua Pork Sliders
-
-### Wednesday: Farfalle with Zucchini and Lemon
+# Wednesday: Farfalle with Zucchini and Lemon
 
 Sometimes family favorites are found when you are just cleaning out the fridge! Check this one out.
 
@@ -5703,12 +3785,6 @@ Chop the zucchini and store in airtight container.
 11. Pour over the pasta and toss well to mix. Add a little of the reserved pasta water to loosen.
 
 12. Sprinkle with the Parmesan cheese and serve alongside or over the tomato slices.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/666)*
@@ -6283,53 +4359,7 @@ Finely dice the red bell pepper and red onion. Slice the cucumber in half length
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### 4TH of July!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Summer Crab Soup
-
-### Tuesday
-
-Coffee Rubbed Short Ribs
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Steak Sandwiches and Cowboy Caviar
-
-### Monday: Summer Crab Soup
+# Monday: Summer Crab Soup
 
 This is my Mom's recipe and it's perfect on a summer evening as its lighter than a traditional bisque. It really provides a sweet, seafood note to the week. I can almost smell the salt air in our backyard...Yum!
 
@@ -6367,65 +4397,13 @@ Serves:4     Prep: 10     Cooking: 25
 
 9. Ladle the soup into shallow bowls and top with remaining crabmeat and chives.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/711)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### 4TH of July!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Summer Crab Soup
-
-### Tuesday
-
-Coffee Rubbed Short Ribs
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Steak Sandwiches and Cowboy Caviar
-
-### Wednesday: Greek Pizzas
+# Wednesday: Greek Pizzas
 
 Make-Your-Own-Pizza parties are one of our favorites at my house. Kids and adults alike LOVE to make their own pizza. Heat the grill, throw out a bunch of toppings and let her rip! A simply dressed salad is the perfect side.
 
@@ -6483,65 +4461,13 @@ Make the broccoli. Bring 1 cup of water to a boil. Add broccoli, cover, and simm
 
 13. Serve pizzas hot with cold broccoli on the side.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/712)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### 4TH of July!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Summer Crab Soup
-
-### Tuesday
-
-Coffee Rubbed Short Ribs
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Steak Sandwiches and Cowboy Caviar
-
-### Thursday: Steak Sandwiches and Cowboy Caviar
+# Thursday: Steak Sandwiches and Cowboy Caviar
 
 My good pal who “just opens cans” yet has more recipes in my binder than Ina Garten, gave me this recipe for Cowboy Caviar. It’s a hit with every crowd, all year long. Thanks D!
 
@@ -6589,65 +4515,13 @@ Assemble the avocado salad. In a good-sized bowl, that you can cover, gently tos
 
 7. OK, I wouldn’t be faithful to the Cowboy Caviar recipe if I didn’t tell you that it tastes SOOO good with Fritos Scoops. There I did it – and you’ll thank me for it!!!
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/713)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### 4TH of July!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Summer Crab Soup
-
-### Tuesday
-
-Coffee Rubbed Short Ribs
-
-### Wednesday
-
-Greek Pizzas
-
-### Thursday
-
-Steak Sandwiches and Cowboy Caviar
-
-### Tuesday: Coffee Rubbed Short Ribs
+# Tuesday: Coffee Rubbed Short Ribs
 
 This dinner is a bit involved but well worth the effort. No crazy techniques required - just some time. I used a BBQ rib method and it worked perfectly! Give yourself a break and use frozen brown rice - its a great product. NOTE: There will be leftover beef for use later in the week.
 
@@ -6710,12 +4584,6 @@ The ribs can be prepped (Steps 2-4) up to a day ahead. The sauce can be made ahe
 9. Serve short ribs on top of herbed rice with diced roasted squash on top.
 
 10. OPTIONAL: To make a sauce, melt the butter in a small saucepan. Add the ¼ cup of the leftover rub mixture, tomato paste and the vinegar. Whisk to combine and simmer for 5-7 minutes. Remove from heat.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/714)*
@@ -7406,55 +5274,9 @@ Serves: 4     Prep: 5     Cooking: 20
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Wednesday: Slow Cooker Minestrone Soup
 
-![Tell a Friend](images/749-slow-cooker-minestrone-soup.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### June 10, 2019
-
-### This Week's Theme:
-
-### A Week So Nice I'm Doing It Twice - Mom Summer!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cod en Papillote
-
-### Tuesday
-
-Tri Tip and Corn Salad
-
-### Wednesday
-
-Slow Cooker Minestrone Soup
-
-### Thursday
-
-Steak Tostadas
-
-### Wednesday: Slow Cooker Minestrone Soup
+![Wednesday: Slow Cooker Minestrone Soup](images/749-slow-cooker-minestrone-soup.jpg)
 
 This soup uses up the last of our garden’s harvest. If there is any left, pop it in the freezer for a rainy evening’s dinner. One whiff of those late summer tomatoes will warm the chilly night.
 
@@ -7498,67 +5320,15 @@ Serves: 6-8     Prep: 15 minutes     Cooking: 3-4 hours HIGH/ 68 LOW
 
 7. Serve in shallow bowls with chopped parsley and grated cheese.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/749)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Monday: Cod en Papillote
 
-![Tell a Friend](images/750-cod-en-papillote.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### June 10, 2019
-
-### This Week's Theme:
-
-### A Week So Nice I'm Doing It Twice - Mom Summer!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cod en Papillote
-
-### Tuesday
-
-Tri Tip and Corn Salad
-
-### Wednesday
-
-Slow Cooker Minestrone Soup
-
-### Thursday
-
-Steak Tostadas
-
-### Monday: Cod en Papillote
+![Monday: Cod en Papillote](images/750-cod-en-papillote.jpg)
 
 I must admit that I am a little obsessed with cooking in parchment or en papillote. Besides the clean eating benefits of steamed fish and vegetables and the flavor imparted in such a short time, how about no pots and pans! Yeah!
 
@@ -7612,67 +5382,15 @@ Serves: 4     Prep: 20     Cooking: 12-15
 
 14. Garnish with sesame seeds and green onion.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/750)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Tuesday: Tri Tip and Corn Salad
 
-![Tell a Friend](images/751-tri-tip-and-corn-salad-.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### June 10, 2019
-
-### This Week's Theme:
-
-### A Week So Nice I'm Doing It Twice - Mom Summer!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cod en Papillote
-
-### Tuesday
-
-Tri Tip and Corn Salad
-
-### Wednesday
-
-Slow Cooker Minestrone Soup
-
-### Thursday
-
-Steak Tostadas
-
-### Tuesday: Tri Tip and Corn Salad
+![Tuesday: Tri Tip and Corn Salad](images/751-tri-tip-and-corn-salad-.jpg)
 
 This dish feels as though we are clinging to summer. Tri tip can make for a great weeknight roast. NOTE: We are cooking just a bit extra for use later in the week.
 
@@ -7721,67 +5439,15 @@ Marinate the steak for30 minutes-24  hours. In a large bowl, whisk together the 
 
 7. Serve slices alongside the corn salad.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/751)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
+# Thursday: Steak Tostadas
 
-![Tell a Friend](images/752-steak-tostadas.jpg)
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### June 10, 2019
-
-### This Week's Theme:
-
-### A Week So Nice I'm Doing It Twice - Mom Summer!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Cod en Papillote
-
-### Tuesday
-
-Tri Tip and Corn Salad
-
-### Wednesday
-
-Slow Cooker Minestrone Soup
-
-### Thursday
-
-Steak Tostadas
-
-### Thursday: Steak Tostadas
+![Thursday: Steak Tostadas](images/752-steak-tostadas.jpg)
 
 I used to fry my leftover corn tortillas but I just found these crispy tostadas at the market and they are a tremendous timesaver. And, no oily mess. Load them up with whatever you have on hand  - olives, peppers, corn, white onion, zucchini, avocado, rice - all sounds good to me. Save this idea as a great DIY  - Tostada Bar for a party.
 
@@ -7820,12 +5486,6 @@ Serves: 4     Prep: 15     Cooking: 8-10
 8. Continue to layer with lettuce, tomato, steak and anything else you have around.
 
 9. Serve with a wedge of lime and plenty of napkins.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/752)*
@@ -8504,53 +6164,7 @@ Serves: 4     Prep: 15     Cooking: 5-7
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### Last Hoorah!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Salmon- Grapefruit Salad & Asparagus Couscous
-
-### Tuesday
-
-Winter Citrus Chicken with Spiced Basmati Rice
-
-### Wednesday
-
-Tomato Soup & Buttermilk Cornbread
-
-### Thursday
-
-Chicken Pot Pie on the Fly
-
-### Thursday: Chicken Pot Pie on the Fly
+# Thursday: Chicken Pot Pie on the Fly
 
 All hail Ina Garten's Chicken Pot Pie. Yes, it is the gold standard but... way too many steps for me on a jacked up Thursday. As a matter of fact, I made this at 5:00 for one of my crew and served the last one around 7:00. It kept beautifully. Winner.
 
@@ -8621,65 +6235,13 @@ Make your pie dough (if you opted out of store bought potion).
 
 14. Serve filling in shallow bowls with piecrust in top.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/800)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### Last Hoorah!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Salmon- Grapefruit Salad & Asparagus Couscous
-
-### Tuesday
-
-Winter Citrus Chicken with Spiced Basmati Rice
-
-### Wednesday
-
-Tomato Soup & Buttermilk Cornbread
-
-### Thursday
-
-Chicken Pot Pie on the Fly
-
-### Wednesday: Tomato Soup & Buttermilk Cornbread
+# Wednesday: Tomato Soup & Buttermilk Cornbread
 
 You won’t be reaching for the canned stuff again. This is the real deal. I found that most homemade tomato soup recipes tasted more like spaghetti sauce but not this one. And, it freezes very well – think: ski house, weekend lunches? NOTE: I rarely suggest a brand but I only use Pomi chopped tomatoes for this recipe as it contains no citric acid.
 
@@ -8752,65 +6314,13 @@ This soup can be made ahead and reheated.
 
 17. Serve warm soup with a big hunk of warm cornbread.
 
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
-
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/801)*
 
 
 <div style="page-break-after:always"></div>
 
-# Tell a Friend
-
-Close
-
-Tell a Friend About Real Family Real Food!
-
-Do you have a friend that could use a little help at mealtime? Maybe needs a few new ideas? Could use a real time savings? Enter their address below and we will let them know about Real Family Real Food today!
-
-From:
-
-To:
-
-Error: You cannot send that many emails in such a short period of time.
-
-Share with a friend!
-
-This Week's Recipes Recipe Archives Mary Beth's Blog About Us
-
-This Week's RecipesRecipe ArchivesPantry
-
-### July 21, 2019
-
-### This Week's Theme:
-
-### Last Hoorah!
-
-Download PDF of shopping list and all sample menus.
-
-Shopping List
-
-### Monday
-
-Salmon- Grapefruit Salad & Asparagus Couscous
-
-### Tuesday
-
-Winter Citrus Chicken with Spiced Basmati Rice
-
-### Wednesday
-
-Tomato Soup & Buttermilk Cornbread
-
-### Thursday
-
-Chicken Pot Pie on the Fly
-
-### Tuesday: Winter Citrus Chicken with Spiced Basmati Rice
+# Tuesday: Winter Citrus Chicken with Spiced Basmati Rice
 
 This dish reminds me of my early days in SF when I first went to El Mansour. My little Yankee palette was blown away by familiar spices combined in a whole new way.  Don't let the ingredients scare you off of this rice - its so simple. You may have to buy a whole jar of cinnamon sticks and cardamom pods but, believe me, you will make this again and again. It's just that good.
 
@@ -8875,12 +6385,6 @@ Plump the currants. Place currants in a small bowl with 1/4 cup very hot water.
 12. Drain the peas and toss with olive oil, salt and pepper.
 
 13. Divide the chicken and garlic among individual plates and squeeze the roasted orange halves over the top. Serve with the peas and rice.
-
-Copyright 2012 Real Family Real Food
-
-Terms of Use | Privacy Policy
-
-This Week's Recipes | Recipe Archives | Mary Beth's Blog | About Us
 
 ---
 *Recovered from the [Wayback Machine](https://web.archive.org/web/realfamilyrealfood.com/this-weeks-recipes/802)*
